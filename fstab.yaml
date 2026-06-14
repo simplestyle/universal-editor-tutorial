@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p147865-e1511029.adobeaemcloud.com/bin/franklin.delivery/bohnertchris/universal-editor-tutorial/main"
+    url: "https://author-p153710-e1614654.adobeaemcloud.com/bin/franklin.delivery/simplestyle/universal-editor-tutorial/main"
     type: "markup"
     suffix: ".html"
